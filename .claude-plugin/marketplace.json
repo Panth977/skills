@@ -1,0 +1,24 @@
+{
+  "name": "panth-skills",
+  "owner": {
+    "name": "Panth977",
+    "url": "https://github.com/Panth977"
+  },
+  "metadata": {
+    "description": "Agent skills by Panth977: TSVG video reports and more."
+  },
+  "plugins": [
+    {
+      "name": "tsvg-report",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/tsvg-report"],
+      "description": "Report finished work as a short narrated TSVG video (.tsvg.zip) in the codebase-explainer look: tsvg new → edit → tsvg make, nothing rendered or encoded. Needs the tsvg CLI (npm install -g github:Panth977/tsvg).",
+      "version": "0.1.0",
+      "category": "productivity",
+      "homepage": "https://github.com/Panth977/skills",
+      "license": "MIT",
+      "keywords": ["tsvg", "video", "report", "explainer", "agent"]
+    }
+  ]
+}
