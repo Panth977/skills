@@ -1,6 +1,6 @@
 ---
 name: tsvg-report
-description: Report finished work (done, rework, progress, an explanation of a change) as a short narrated TSVG video (.tsvg.zip) instead of a wall of text, in the codebase-explainer look. Use when an agent reports to a person on a ticket, PR or chat, when asked for a "video report", "TSVG report" or "explain this change as a video", or when the user mentions TSVG. Three commands: tsvg new → edit → tsvg make; nothing is rendered or encoded.
+description: Report finished work (done, rework, progress, an explanation of a change) as a short narrated TSVG video (.tsvg.zip) instead of a wall of text, in the codebase-explainer look. Use when an agent reports to a person on a ticket, PR or chat, when asked for a "video report", "TSVG report" or "explain this change as a video", or when the user mentions TSVG. Three commands (tsvg new → edit → tsvg make); nothing is rendered or encoded.
 ---
 
 # TSVG reports: video without rendering
