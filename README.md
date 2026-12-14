@@ -5,6 +5,7 @@ Agent skills for Claude Code and every agent that reads `SKILL.md` (Codex, Curso
 | Skill | What it does |
 | --- | --- |
 | [`tsvg-report`](skills/tsvg-report/SKILL.md) | Report finished work as a short narrated [TSVG](https://github.com/Panth977/tsvg) video (`.tsvg.zip`) in the codebase-explainer look: `tsvg new` → edit → `tsvg make`. Nothing is rendered or encoded; the player draws it live. |
+| [`session-to-yt-video`](skills/session-to-yt-video/SKILL.md) | Turn a Claude Code session transcript into a narrated YouTube / social explainer mp4: your real prompts typed in a Claude Code terminal next to the app changing, a pixel Claude mascot with karaoke subtitles, an ElevenLabs voice, and a HyperFrames render built per scene, so a rework only redoes that scene. |
 
 ## Install
 
@@ -32,7 +33,9 @@ As a Claude Code plugin marketplace:
 npm install -g github:Panth977/tsvg
 ```
 
-Narration is baked with Kokoro (local) when it is set up; otherwise `tsvg make x.tsvg --tts en=voca` uses the player's in-browser voice. See the skill for details.
+`session-to-yt-video` needs Node ≥ 22, ffmpeg, Python 3, Playwright (installed by its `new_project.sh`), [HyperFrames](https://www.npmjs.com/package/hyperframes) via `npx`, and the ElevenLabs MCP connector for the voice (it spends ElevenLabs credits, one take per scene).
+
+For `tsvg-report`: narration is baked with Kokoro (local) when it is set up; otherwise `tsvg make x.tsvg --tts en=voca` uses the player's in-browser voice. See the skill for details.
 
 ## License
 
