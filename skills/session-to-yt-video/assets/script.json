@@ -1,0 +1,34 @@
+[
+ {
+  "id": "open",
+  "lines": [
+   {"v": "P:open1", "t": "[warmly] This is the story of one afternoon... one small app... and about a dozen prompts to Claude Code."},
+   {"v": "P:open2", "t": "The code isn't the interesting part. What I want to show you is what I was thinking, and how each thought turned into a prompt."},
+   {"v": "P:open2", "hold": 1.2}
+  ]
+ },
+ {
+  "id": "problem",
+  "lines": [
+   {"v": "A", "clip": "before_filter", "t": "Here's where I started. A todo list that works... until you have two hundred items, and every keystroke in the filter freezes it."},
+   {"v": "A", "hold": 2.0}
+  ]
+ },
+ {
+  "id": "p0",
+  "p": 0,
+  "lines": [
+   {"v": "T", "t": "So my first prompt wasn't a fix. [curious] It was a question. Where does the time actually go?"},
+   {"v": "W", "t": "It measured before it touched anything. [short pause] And the answer surprised me."},
+   {"v": "A", "hold": 2.5}
+  ]
+ },
+ {
+  "id": "outro",
+  "lines": [
+   {"v": "P:o1", "t": "Ask before you build. Describe the approach... not just the outcome."},
+   {"v": "P:o2", "t": "[warmly] The AI wrote the code. [short pause] The thinking... was mine."},
+   {"v": "P:o2", "hold": 2.0}
+  ]
+ }
+]

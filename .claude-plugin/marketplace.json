@@ -5,20 +5,50 @@
     "url": "https://github.com/Panth977"
   },
   "metadata": {
-    "description": "Agent skills by Panth977: TSVG video reports and more."
+    "description": "Agent skills by Panth977: TSVG video reports, Claude-session-to-YouTube explainers and more."
   },
   "plugins": [
     {
       "name": "tsvg-report",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/tsvg-report"],
+      "skills": [
+        "./skills/tsvg-report"
+      ],
       "description": "Report finished work as a short narrated TSVG video (.tsvg.zip) in the codebase-explainer look: tsvg new → edit → tsvg make, nothing rendered or encoded. Needs the tsvg CLI (npm install -g github:Panth977/tsvg).",
       "version": "0.1.0",
       "category": "productivity",
       "homepage": "https://github.com/Panth977/skills",
       "license": "MIT",
-      "keywords": ["tsvg", "video", "report", "explainer", "agent"]
+      "keywords": [
+        "tsvg",
+        "video",
+        "report",
+        "explainer",
+        "agent"
+      ]
+    },
+    {
+      "name": "session-to-yt-video",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/session-to-yt-video"
+      ],
+      "description": "Turn a Claude Code session transcript into a narrated YouTube/social explainer mp4: your real prompts typed in a Claude Code terminal next to the app changing, a pixel Claude mascot with karaoke subtitles, ElevenLabs voice, HyperFrames render, rendered per scene so reworks are cheap.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "homepage": "https://github.com/Panth977/skills",
+      "license": "MIT",
+      "keywords": [
+        "video",
+        "youtube",
+        "claude-code",
+        "transcript",
+        "explainer",
+        "hyperframes",
+        "elevenlabs"
+      ]
     }
   ]
 }

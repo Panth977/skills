@@ -1,0 +1,36 @@
+{
+  "_doc": "Per-video settings read by hfsrc/build.py and render.py. Placeholder values for a generic todo app: replace them.",
+  "title": "a todo app, one afternoon, 12 prompts",
+  "session": "<session-uuid>",
+  "out": "~/Movies/todo-app-explainer.mp4",
+  "term": {
+    "title": "todo-app — claude",
+    "version": "v2.x",
+    "model": "Opus · Claude Max",
+    "cwd": "~/code/todo-app",
+    "mode": "⏵⏵ auto mode on"
+  },
+  "_focus": "camera zoom regions [x, y, w, h] in app-clip pixels (clips are 1280×880): measure on a clip frame",
+  "focus": {
+    "list": [80, 140, 760, 600],
+    "filter": [80, 60, 760, 80],
+    "sidebar": [900, 60, 360, 780]
+  },
+  "_acc": "words of the big hero sentences (P lines) that turn accent orange once spoken; lower case with punctuation",
+  "acc": ["afternoon...", "prompt.", "mine.", "outcome."],
+  "_urls": "text in the fake browser URL bar per clip: [clip name or name prefix, text]; first match wins",
+  "urls": [
+    ["after_scroll", "localhost:3000/?view=dashboard"],
+    ["rep_report", "todo-app/reports/report.html"],
+    ["", "localhost:3000"]
+  ],
+  "placeholder_clip": "before_click",
+  "_code": "optional code panel for D:code lines: file is relative to video-src; hl = {line offset in the D:code run: [code lines]}",
+  "code": {
+    "file": "starter-code.js.txt",
+    "title": "src/components/TodoList.jsx",
+    "note": "— the starter",
+    "blocks": [[1, 12], [30, 41]],
+    "hl": {"0": [5, 8], "1": [34]}
+  }
+}
